@@ -19,9 +19,13 @@ Open the page through the local server and check the layout at desktop and mobil
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Explore a foto de Busan e os créditos. O controle ao final da página permite selecionar fotos para a sessão atual.
+Escolha **Adicionar fotos à sessão** e selecione uma imagem local. O álbum mantém a foto de Busan e acrescenta a imagem selecionada até a próxima recarga. O exemplo usa a imagem da M101 com crédito a NASA / ESA, incluída no projeto Fotoblog.
 
-**1. Diário de viagem e seletor de fotos**
+**1. Álbum de Busan**
 
-![Diário de viagem e seletor de fotos](docs/fluxo/1.png)
+![Álbum de Busan](docs/fluxo/1.png)
+
+**2. Foto adicionada à sessão**
+
+![Foto adicionada à sessão](docs/fluxo/2.png)
 <!-- /fluxo -->
